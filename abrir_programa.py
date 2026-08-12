@@ -13,7 +13,7 @@ OBS: copie o config.json para dentro da pasta dist (junto do executável)
 
 import json
 import os
-import subprocess
+import subprocess 
 import sys
 
 # ============================================================
