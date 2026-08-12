@@ -1,0 +1,6 @@
+# programas geragos pelo pyinstaller
+abrir_programa.spec
+/dist
+/build
+#virtual env
+/autoenv
