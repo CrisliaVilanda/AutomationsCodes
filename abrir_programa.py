@@ -84,6 +84,15 @@ def abrir_arquivo(caminho_arquivo: str) -> None:
     except Exception as erro:
         print(f"ERRO inesperado ao abrir o arquivo: {erro}")
         sys.exit(1)
+        
+def abrir_timer() -> None:
+    """Abre o app nativo de Relógio do Windows (aba de Timer/Temporizador)."""
+    try:
+        os.startfile("ms-clock:")
+        print("App de Relógio (Timer) aberto com sucesso.")
+    except Exception as erro:
+        print(f"ERRO ao abrir o Timer do Windows: {erro}")
+        # Não interrompe o script - abrir o timer é uma ação complementar
 
 
 # ============================================================
@@ -94,3 +103,4 @@ if __name__ == "__main__":
     config = carregar_configuracoes()
     abrir_programa(config["caminho_programa"])
     abrir_arquivo(config["caminho_arquivo"])
+    abrir_timer() 
